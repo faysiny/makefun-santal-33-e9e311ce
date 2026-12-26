@@ -9,4 +9,4 @@ Steps:
 3. Add iris, violet leaf, and cardamom; swirl 20s.
 4. Pour in 70.0g alcohol, cap tightly, and invert 12 times (never shake).
 Maturation: Rest dark at 16-20°C for 3 weeks; chill 24h and coffee-filter if hazy before bottling.
-Patch Test: Apply 1 drop to clean inner forearm; wait 24-48h for redness or itching. Flammable; external use only.""")
+Safety: Verify supplier IFRA Cat. 4 limits. Patch-test 1 drop on inner forearm 24-48h; stop if irritated. Flammable.""")
